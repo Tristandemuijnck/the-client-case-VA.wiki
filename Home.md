@@ -1,1 +1,1 @@
-Welcome to the the-client-case-VA wiki!
+Deze wiki beschrijft het werkproces gedurende het toolgankelijkheid project
