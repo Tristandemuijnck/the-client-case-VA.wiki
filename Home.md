@@ -1,1 +1,1 @@
-Deze wiki beschrijft het werkproces gedurende het toolgankelijkheid project
+Deze wiki beschrijft het werkproces gedurende het toolgankelijkheid project.
