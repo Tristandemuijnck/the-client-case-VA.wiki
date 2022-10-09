@@ -7,7 +7,8 @@ Ik ben begonnen met het maken van een aantal LoFi schetsen. Dit doe ik om meerde
 
 ### Basis
 <img src="https://user-images.githubusercontent.com/43402897/194776555-4aa56f10-4169-4008-8893-87ba68f10d18.png" width="400">
+Basis van de tool zonder footer.
 
 <img src="https://user-images.githubusercontent.com/43402897/194776592-224723a1-c64b-4e80-9d3f-efd61419be6b.png" width="400">
-
+Basis van de tool met footer.
 ## HiFi
