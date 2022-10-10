@@ -32,5 +32,16 @@ Ik ben begonnen met het maken van een aantal LoFi schetsen. Dit doe ik om meerde
 |:--:|:--:|:--:|
 | *Schets 4* | *Schets 5, Desktop/Tablet layout* | *Schets 6, Mobile layout* |
 
+***
 
 ## HiFi
+
+| <img src="https://user-images.githubusercontent.com/43402897/194930902-6569b801-f6d3-444f-9332-3614732584e9.png" width="400"> | <img src="https://user-images.githubusercontent.com/43402897/194930941-85e51bf3-c5d4-49bd-8325-25d1c34a043b.png" width="400"> |
+|:--:|:--:|
+| *Landing page* | *Content page - All closed* |
+
+| <img src="https://user-images.githubusercontent.com/43402897/194930982-faa3719b-3d56-4f54-9c63-76733a3b041a.png" width="400"> | <img src="https://user-images.githubusercontent.com/43402897/194930989-167d6ef8-4479-4d8b-98d5-fb57e0d1efbb.png" width="400"> |
+|:--:|:--:|
+| *Content page - 1 open* | *Content page - All open* |
+
+
