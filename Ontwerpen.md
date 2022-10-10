@@ -35,6 +35,7 @@ Ik ben begonnen met het maken van een aantal LoFi schetsen. Dit doe ik om meerde
 ***
 
 ## HiFi
+Vervolgens ben ik HiFi schetsen gaan maken van de gekozen LoFi layouts.
 
 | <img src="https://user-images.githubusercontent.com/43402897/194930902-6569b801-f6d3-444f-9332-3614732584e9.png" width="400"> | <img src="https://user-images.githubusercontent.com/43402897/194930941-85e51bf3-c5d4-49bd-8325-25d1c34a043b.png" width="400"> |
 |:--:|:--:|
