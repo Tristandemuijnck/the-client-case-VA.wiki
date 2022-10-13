@@ -35,7 +35,7 @@ Ik ben begonnen met de mobile responsiveness, omdat het naar mijn idee makkelijk
 Na de mobile versie ben ik aan de slag gegaan met de tablet & desktop versie. Wat de landing page betreft is het voornamelijk spacing tussen de buttons.
 
 <img src="https://user-images.githubusercontent.com/43402897/195680676-5cd6fce3-2be9-4c69-9c4f-8614c859d952.png" width="400">
-<img src="https://user-images.githubusercontent.com/43402897/195680894-de6e4b80-47b9-49fb-8ea9-8438ff20d84f.png" width="700">
+<img src="https://user-images.githubusercontent.com/43402897/195680894-de6e4b80-47b9-49fb-8ea9-8438ff20d84f.png" width="600">
 
 
 
