@@ -5,7 +5,7 @@ Voorafgaand aan het bouwen heb ik ervoor gezorgd dat er een duidelijke structuur
 
 ***
 
-## Het begin
+## Structuur & Landing page 
 Ik ben begonnen met het maken van de juiste files. Denk hierbij aan index.html, styles.css en script.js. Daarna heb ik een begin gemaakt aan de landing page (index), zodat ik een goede basis heb om mee verder te werken. Hier heb ik wat basis styling aan toegevoegd om een idee te krijgen hoe de website ongeveer verdeeld gaat worden. 
 
 ![image](https://user-images.githubusercontent.com/43402897/195672054-3e9f02c6-b15b-41e2-8ab9-a32f326fe342.png)
