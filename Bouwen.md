@@ -1,7 +1,7 @@
 ## Github
 Voorafgaand aan het bouwen heb ik ervoor gezorgd dat er een duidelijke structuur aanwezig is op Github. Zo heb ik aparte mapjes aangemaakt voor de styling, scripts en andere resources zoals images.
 
-<img src="https://user-images.githubusercontent.com/43402897/195670664-dc840ed2-8d98-4092-a8d7-7070a125171c.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/195670664-dc840ed2-8d98-4092-a8d7-7070a125171c.png" width="300">
 
 ***
 
@@ -19,4 +19,13 @@ Met een goede basis op de landing page was het tijd om een basis te maken voor d
 
 Ik heb hier gebruik gemaakt van een `<header>`, `<main>` en `<section>` net als op de landing page. Daarnaast heb ik ook nog een `<nav>` toegevoegd voor navigatie door de verschillende kaarten met info. De `<section>` bestaat hier weer uit een aantal kaarten met elk een `<article>` die elk weer een `<h2>` en een `<p>` bevatten.
 
+***
+
+## Responsiveness & Mobile landing page
+De verschillende pages moeten allemaal responsive zijn op verschillende soorten apparaten. Ik heb ervoor gekozen om drie main apparaat groottes te gebruiken, namelijk: Mobile, Tablet en Desktop. 
+
+<img src="https://user-images.githubusercontent.com/43402897/195677683-f945f72a-6a5f-4f51-ab2d-fd85eec4be8b.png" width="300">
+
+
+Ik ben begonnen met de mobile responsiveness, omdat het naar mijn idee makkelijker is om elementen te vergroten naar een grotere page dan te moeten verkleinen waardoor het mogelijk niet allemaal past. Mocht ik meer elementen toe willen voegen aan de grotere schermen, kan ik gebruik maken van `display: none` om de elementen te hiden bij de mobile versie.
 
